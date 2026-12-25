@@ -1,0 +1,501 @@
+{
+  "summary": {
+    "dataset": "synthetic-v1",
+    "engine": "qwen2.5:3b",
+    "cases": 40,
+    "baseline_correct": 19,
+    "category_correct": 37,
+    "correct_with_exact_line": 36,
+    "abstained": 1
+  },
+  "runs": [
+    {
+      "expected": "dependency",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "ModuleNotFoundError: yaml",
+        "Process exited with code 1"
+      ],
+      "baseline": "dependency",
+      "predicted": "dependency",
+      "line": 3
+    },
+    {
+      "expected": "dependency",
+      "log": [
+        "Starting job",
+        "Warning: DNS lookup failed, recovered on retry",
+        "npm ERR! ERESOLVE constraint violation",
+        "Process exited with code 1"
+      ],
+      "baseline": "network",
+      "predicted": "dependency",
+      "line": 3
+    },
+    {
+      "expected": "dependency",
+      "log": [
+        "Starting job",
+        "Warning: test helper timed out, retry succeeded",
+        "Cannot find module vite",
+        "Process exited with code 1"
+      ],
+      "baseline": "timeout",
+      "predicted": "dependency",
+      "line": 3
+    },
+    {
+      "expected": "dependency",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "No matching distribution found for scipy",
+        "AssertionError: job failed",
+        "Process exited with code 1"
+      ],
+      "baseline": "dependency",
+      "predicted": "dependency",
+      "line": 3
+    },
+    {
+      "expected": "dependency",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "Cannot resolve artifact dev.sample:client:jar",
+        "Process exited with code 1"
+      ],
+      "baseline": "unknown",
+      "predicted": "dependency",
+      "line": 3
+    },
+    {
+      "expected": "compile",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "SyntaxError at config.py:17",
+        "Process exited with code 1"
+      ],
+      "baseline": "compile",
+      "predicted": "compile",
+      "line": 3
+    },
+    {
+      "expected": "compile",
+      "log": [
+        "Starting job",
+        "Warning: DNS lookup failed, recovered on retry",
+        "error TS2312 invalid interface",
+        "Process exited with code 1"
+      ],
+      "baseline": "network",
+      "predicted": "compile",
+      "line": 3
+    },
+    {
+      "expected": "compile",
+      "log": [
+        "Starting job",
+        "Warning: test helper timed out, retry succeeded",
+        "javac: cannot find symbol Order",
+        "Process exited with code 1"
+      ],
+      "baseline": "timeout",
+      "predicted": "compile",
+      "line": 3
+    },
+    {
+      "expected": "compile",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "unexpected token } at src/main.js",
+        "AssertionError: job failed",
+        "Process exited with code 1"
+      ],
+      "baseline": "compile",
+      "predicted": "compile",
+      "line": 3
+    },
+    {
+      "expected": "compile",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "error[E0382] use of moved value",
+        "Process exited with code 1"
+      ],
+      "baseline": "unknown",
+      "predicted": "compile",
+      "line": 3
+    },
+    {
+      "expected": "assertion",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "AssertionError: 4 != 3",
+        "Process exited with code 1"
+      ],
+      "baseline": "assertion",
+      "predicted": "assertion",
+      "line": 3
+    },
+    {
+      "expected": "assertion",
+      "log": [
+        "Starting job",
+        "Warning: DNS lookup failed, recovered on retry",
+        "Expected 200 but got 500",
+        "Process exited with code 1"
+      ],
+      "baseline": "network",
+      "predicted": "network",
+      "line": 4
+    },
+    {
+      "expected": "assertion",
+      "log": [
+        "Starting job",
+        "Warning: test helper timed out, retry succeeded",
+        "comparisonFailure in totals",
+        "Process exited with code 1"
+      ],
+      "baseline": "timeout",
+      "predicted": "assertion",
+      "line": 3
+    },
+    {
+      "expected": "assertion",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "assert failed: balance == 0",
+        "AssertionError: job failed",
+        "Process exited with code 1"
+      ],
+      "baseline": "assertion",
+      "predicted": "assertion",
+      "line": 3
+    },
+    {
+      "expected": "assertion",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "snapshot differs from reference",
+        "Process exited with code 1"
+      ],
+      "baseline": "unknown",
+      "predicted": "unknown",
+      "line": null
+    },
+    {
+      "expected": "timeout",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "Request timed out after 60s",
+        "Process exited with code 1"
+      ],
+      "baseline": "timeout",
+      "predicted": "timeout",
+      "line": 3
+    },
+    {
+      "expected": "timeout",
+      "log": [
+        "Starting job",
+        "Warning: DNS lookup failed, recovered on retry",
+        "Deadline exceeded while waiting",
+        "Process exited with code 1"
+      ],
+      "baseline": "network",
+      "predicted": "timeout",
+      "line": 3
+    },
+    {
+      "expected": "timeout",
+      "log": [
+        "Starting job",
+        "Warning: test helper timed out, retry succeeded",
+        "TimeoutError on checkout",
+        "Process exited with code 1"
+      ],
+      "baseline": "timeout",
+      "predicted": "timeout",
+      "line": 3
+    },
+    {
+      "expected": "timeout",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "ReadTimeoutException after 45s",
+        "AssertionError: job failed",
+        "Process exited with code 1"
+      ],
+      "baseline": "timeout",
+      "predicted": "network",
+      "line": 3
+    },
+    {
+      "expected": "timeout",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "runner stopped after exceeding 6h limit",
+        "Process exited with code 1"
+      ],
+      "baseline": "unknown",
+      "predicted": "timeout",
+      "line": 3
+    },
+    {
+      "expected": "permissions",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "EACCES opening output",
+        "Process exited with code 1"
+      ],
+      "baseline": "permissions",
+      "predicted": "permissions",
+      "line": 3
+    },
+    {
+      "expected": "permissions",
+      "log": [
+        "Starting job",
+        "Warning: DNS lookup failed, recovered on retry",
+        "Resource permission denied",
+        "Process exited with code 1"
+      ],
+      "baseline": "network",
+      "predicted": "permissions",
+      "line": 3
+    },
+    {
+      "expected": "permissions",
+      "log": [
+        "Starting job",
+        "Warning: test helper timed out, retry succeeded",
+        "registry: unauthorized",
+        "Process exited with code 1"
+      ],
+      "baseline": "timeout",
+      "predicted": "permissions",
+      "line": 3
+    },
+    {
+      "expected": "permissions",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "AccessDenied on object put",
+        "AssertionError: job failed",
+        "Process exited with code 1"
+      ],
+      "baseline": "permissions",
+      "predicted": "permissions",
+      "line": 3
+    },
+    {
+      "expected": "permissions",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "HTTP 403 forbidden",
+        "Process exited with code 1"
+      ],
+      "baseline": "permissions",
+      "predicted": "permissions",
+      "line": 3
+    },
+    {
+      "expected": "network",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "ENOTFOUND registry.npmjs.org",
+        "Process exited with code 1"
+      ],
+      "baseline": "network",
+      "predicted": "network",
+      "line": 3
+    },
+    {
+      "expected": "network",
+      "log": [
+        "Starting job",
+        "Warning: DNS lookup failed, recovered on retry",
+        "Connection refused on port 6379",
+        "Process exited with code 1"
+      ],
+      "baseline": "network",
+      "predicted": "network",
+      "line": 3
+    },
+    {
+      "expected": "network",
+      "log": [
+        "Starting job",
+        "Warning: test helper timed out, retry succeeded",
+        "fetch failed ECONNREFUSED",
+        "Process exited with code 1"
+      ],
+      "baseline": "timeout",
+      "predicted": "network",
+      "line": 3
+    },
+    {
+      "expected": "network",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "could not resolve host mirror",
+        "AssertionError: job failed",
+        "Process exited with code 1"
+      ],
+      "baseline": "network",
+      "predicted": "network",
+      "line": 3
+    },
+    {
+      "expected": "network",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "Name or service not known",
+        "Process exited with code 1"
+      ],
+      "baseline": "unknown",
+      "predicted": "network",
+      "line": 3
+    },
+    {
+      "expected": "database",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "SQLSTATE 23505",
+        "Process exited with code 1"
+      ],
+      "baseline": "database",
+      "predicted": "database",
+      "line": 3
+    },
+    {
+      "expected": "database",
+      "log": [
+        "Starting job",
+        "Warning: DNS lookup failed, recovered on retry",
+        "deadlock detected in update",
+        "Process exited with code 1"
+      ],
+      "baseline": "network",
+      "predicted": "database",
+      "line": 3
+    },
+    {
+      "expected": "database",
+      "log": [
+        "Starting job",
+        "Warning: test helper timed out, retry succeeded",
+        "migration failed at V14",
+        "Process exited with code 1"
+      ],
+      "baseline": "timeout",
+      "predicted": "database",
+      "line": 3
+    },
+    {
+      "expected": "database",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "relation accounts does not exist",
+        "AssertionError: job failed",
+        "Process exited with code 1"
+      ],
+      "baseline": "database",
+      "predicted": "database",
+      "line": 3
+    },
+    {
+      "expected": "database",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "foreign key constraint violated on insert",
+        "Process exited with code 1"
+      ],
+      "baseline": "unknown",
+      "predicted": "database",
+      "line": 3
+    },
+    {
+      "expected": "memory",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "Worker OOMKilled",
+        "Process exited with code 1"
+      ],
+      "baseline": "memory",
+      "predicted": "memory",
+      "line": 3
+    },
+    {
+      "expected": "memory",
+      "log": [
+        "Starting job",
+        "Warning: DNS lookup failed, recovered on retry",
+        "Java heap out of memory",
+        "Process exited with code 1"
+      ],
+      "baseline": "network",
+      "predicted": "memory",
+      "line": 3
+    },
+    {
+      "expected": "memory",
+      "log": [
+        "Starting job",
+        "Warning: test helper timed out, retry succeeded",
+        "exit code 137",
+        "Process exited with code 1"
+      ],
+      "baseline": "timeout",
+      "predicted": "memory",
+      "line": 3
+    },
+    {
+      "expected": "memory",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "allocation reached heap limit",
+        "AssertionError: job failed",
+        "Process exited with code 1"
+      ],
+      "baseline": "memory",
+      "predicted": "memory",
+      "line": 5
+    },
+    {
+      "expected": "memory",
+      "log": [
+        "Starting job",
+        "Restored cache",
+        "GC overhead limit exceeded",
+        "Process exited with code 1"
+      ],
+      "baseline": "unknown",
+      "predicted": "memory",
+      "line": 3
+    }
+  ]
+}

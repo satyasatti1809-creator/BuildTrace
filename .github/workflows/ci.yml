@@ -29,5 +29,10 @@ jobs:
       - run: python -m pytest -q
         env:
           DATABASE_URL: postgresql://postgres:postgres@localhost:5432/buildtrace
-      - run: python benchmark.py
+      - name: Replay deterministic baselines and verify published results
+        run: |
+          python benchmark.py
+          python evaluate.py first
+          python evaluate.py rules
+          git diff --exit-code -- evaluation/first.json evaluation/rules.json rules-results.json
       - run: docker compose build

@@ -1,4 +1,5 @@
 .env
+original_diagnosis.py
 *.log
 .venv/
 __pycache__/

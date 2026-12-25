@@ -1,0 +1,1143 @@
+{
+  "engine": "original",
+  "data_sha256": "706bbda30402fe09b50d9e313d927a2227dce38ab7b7e07eaf314b8311441d25",
+  "model": "qwen2.5:3b",
+  "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "ollama": "0.40.22",
+  "cases": 160,
+  "correct": 126,
+  "correct_and_cited": 121,
+  "abstained": 0,
+  "by_category": {
+    "dependency": 9,
+    "database": 16,
+    "assertion": 20,
+    "timeout": 19,
+    "compile": 18,
+    "permissions": 14,
+    "memory": 12,
+    "network": 18
+  },
+  "predictions": [
+    {
+      "case": 1,
+      "predicted": "compile",
+      "line": 8,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 2,
+      "predicted": "permissions",
+      "line": 7,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 3,
+      "predicted": "network",
+      "line": 7,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 4,
+      "predicted": "compile",
+      "line": 8,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 5,
+      "predicted": "memory",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 6,
+      "predicted": "dependency",
+      "line": 5,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 7,
+      "predicted": "assertion",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 8,
+      "predicted": "network",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 9,
+      "predicted": "network",
+      "line": 7,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 10,
+      "predicted": "network",
+      "line": 3,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 11,
+      "predicted": "database",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 12,
+      "predicted": "compile",
+      "line": 8,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 13,
+      "predicted": "timeout",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 14,
+      "predicted": "timeout",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 15,
+      "predicted": "timeout",
+      "line": 7,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 16,
+      "predicted": "compile",
+      "line": 7,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 17,
+      "predicted": "database",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 18,
+      "predicted": "assertion",
+      "line": 7,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 19,
+      "predicted": "timeout",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 20,
+      "predicted": "dependency",
+      "line": 2,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 21,
+      "predicted": "dependency",
+      "line": 9,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 22,
+      "predicted": "network",
+      "line": 4,
+      "correct": true,
+      "exact": false
+    },
+    {
+      "case": 23,
+      "predicted": "timeout",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 24,
+      "predicted": "timeout",
+      "line": 9,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 25,
+      "predicted": "network",
+      "line": 8,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 26,
+      "predicted": "permissions",
+      "line": 5,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 27,
+      "predicted": "database",
+      "line": 2,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 28,
+      "predicted": "compile",
+      "line": 3,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 29,
+      "predicted": "compile",
+      "line": 8,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 30,
+      "predicted": "network",
+      "line": 7,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 31,
+      "predicted": "compile",
+      "line": 8,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 32,
+      "predicted": "compile",
+      "line": 8,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 33,
+      "predicted": "network",
+      "line": 8,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 34,
+      "predicted": "memory",
+      "line": 9,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 35,
+      "predicted": "assertion",
+      "line": 8,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 36,
+      "predicted": "compile",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 37,
+      "predicted": "permissions",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 38,
+      "predicted": "permissions",
+      "line": 3,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 39,
+      "predicted": "assertion",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 40,
+      "predicted": "permissions",
+      "line": 9,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 41,
+      "predicted": "timeout",
+      "line": 8,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 42,
+      "predicted": "compile",
+      "line": 7,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 43,
+      "predicted": "compile",
+      "line": 5,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 44,
+      "predicted": "permissions",
+      "line": 6,
+      "correct": true,
+      "exact": false
+    },
+    {
+      "case": 45,
+      "predicted": "assertion",
+      "line": 9,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 46,
+      "predicted": "assertion",
+      "line": 6,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 47,
+      "predicted": "compile",
+      "line": 8,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 48,
+      "predicted": "timeout",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 49,
+      "predicted": "memory",
+      "line": 5,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 50,
+      "predicted": "memory",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 51,
+      "predicted": "database",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 52,
+      "predicted": "assertion",
+      "line": 5,
+      "correct": true,
+      "exact": false
+    },
+    {
+      "case": 53,
+      "predicted": "database",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 54,
+      "predicted": "assertion",
+      "line": 8,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 55,
+      "predicted": "assertion",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 56,
+      "predicted": "network",
+      "line": 5,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 57,
+      "predicted": "assertion",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 58,
+      "predicted": "network",
+      "line": 8,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 59,
+      "predicted": "compile",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 60,
+      "predicted": "database",
+      "line": 7,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 61,
+      "predicted": "permissions",
+      "line": 9,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 62,
+      "predicted": "dependency",
+      "line": 4,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 63,
+      "predicted": "compile",
+      "line": 8,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 64,
+      "predicted": "database",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 65,
+      "predicted": "assertion",
+      "line": 5,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 66,
+      "predicted": "assertion",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 67,
+      "predicted": "memory",
+      "line": 7,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 68,
+      "predicted": "compile",
+      "line": 4,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 69,
+      "predicted": "compile",
+      "line": 8,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 70,
+      "predicted": "compile",
+      "line": 7,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 71,
+      "predicted": "network",
+      "line": 3,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 72,
+      "predicted": "assertion",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 73,
+      "predicted": "compile",
+      "line": 7,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 74,
+      "predicted": "compile",
+      "line": 8,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 75,
+      "predicted": "permissions",
+      "line": 7,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 76,
+      "predicted": "memory",
+      "line": 3,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 77,
+      "predicted": "compile",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 78,
+      "predicted": "compile",
+      "line": 6,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 79,
+      "predicted": "compile",
+      "line": 4,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 80,
+      "predicted": "timeout",
+      "line": 4,
+      "correct": true,
+      "exact": false
+    },
+    {
+      "case": 81,
+      "predicted": "timeout",
+      "line": 3,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 82,
+      "predicted": "assertion",
+      "line": 3,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 83,
+      "predicted": "network",
+      "line": 8,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 84,
+      "predicted": "compile",
+      "line": 7,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 85,
+      "predicted": "timeout",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 86,
+      "predicted": "assertion",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 87,
+      "predicted": "compile",
+      "line": 7,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 88,
+      "predicted": "compile",
+      "line": 5,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 89,
+      "predicted": "timeout",
+      "line": 3,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 90,
+      "predicted": "network",
+      "line": 3,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 91,
+      "predicted": "database",
+      "line": 5,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 92,
+      "predicted": "assertion",
+      "line": 8,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 93,
+      "predicted": "memory",
+      "line": 5,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 94,
+      "predicted": "compile",
+      "line": 7,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 95,
+      "predicted": "compile",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 96,
+      "predicted": "compile",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 97,
+      "predicted": "assertion",
+      "line": 4,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 98,
+      "predicted": "assertion",
+      "line": 9,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 99,
+      "predicted": "dependency",
+      "line": 6,
+      "correct": true,
+      "exact": false
+    },
+    {
+      "case": 100,
+      "predicted": "assertion",
+      "line": 7,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 101,
+      "predicted": "memory",
+      "line": 5,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 102,
+      "predicted": "assertion",
+      "line": 9,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 103,
+      "predicted": "assertion",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 104,
+      "predicted": "network",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 105,
+      "predicted": "permissions",
+      "line": 8,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 106,
+      "predicted": "dependency",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 107,
+      "predicted": "timeout",
+      "line": 8,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 108,
+      "predicted": "compile",
+      "line": 7,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 109,
+      "predicted": "permissions",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 110,
+      "predicted": "assertion",
+      "line": 5,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 111,
+      "predicted": "dependency",
+      "line": 8,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 112,
+      "predicted": "network",
+      "line": 9,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 113,
+      "predicted": "memory",
+      "line": 3,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 114,
+      "predicted": "network",
+      "line": 6,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 115,
+      "predicted": "network",
+      "line": 3,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 116,
+      "predicted": "dependency",
+      "line": 9,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 117,
+      "predicted": "permissions",
+      "line": 5,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 118,
+      "predicted": "compile",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 119,
+      "predicted": "network",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 120,
+      "predicted": "timeout",
+      "line": 3,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 121,
+      "predicted": "compile",
+      "line": 5,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 122,
+      "predicted": "compile",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 123,
+      "predicted": "assertion",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 124,
+      "predicted": "compile",
+      "line": 6,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 125,
+      "predicted": "database",
+      "line": 3,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 126,
+      "predicted": "dependency",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 127,
+      "predicted": "network",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 128,
+      "predicted": "network",
+      "line": 4,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 129,
+      "predicted": "assertion",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 130,
+      "predicted": "assertion",
+      "line": 4,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 131,
+      "predicted": "dependency",
+      "line": 9,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 132,
+      "predicted": "permissions",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 133,
+      "predicted": "compile",
+      "line": 6,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 134,
+      "predicted": "timeout",
+      "line": 5,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 135,
+      "predicted": "timeout",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 136,
+      "predicted": "dependency",
+      "line": 5,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 137,
+      "predicted": "permissions",
+      "line": 8,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 138,
+      "predicted": "timeout",
+      "line": 3,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 139,
+      "predicted": "database",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 140,
+      "predicted": "database",
+      "line": 7,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 141,
+      "predicted": "compile",
+      "line": 3,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 142,
+      "predicted": "network",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 143,
+      "predicted": "compile",
+      "line": 6,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 144,
+      "predicted": "permissions",
+      "line": 5,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 145,
+      "predicted": "timeout",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 146,
+      "predicted": "database",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 147,
+      "predicted": "compile",
+      "line": 7,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 148,
+      "predicted": "dependency",
+      "line": 4,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 149,
+      "predicted": "memory",
+      "line": 3,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 150,
+      "predicted": "database",
+      "line": 9,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 151,
+      "predicted": "network",
+      "line": 3,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 152,
+      "predicted": "memory",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 153,
+      "predicted": "network",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 154,
+      "predicted": "timeout",
+      "line": 7,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 155,
+      "predicted": "database",
+      "line": 7,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 156,
+      "predicted": "compile",
+      "line": 4,
+      "correct": false,
+      "exact": false
+    },
+    {
+      "case": 157,
+      "predicted": "compile",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 158,
+      "predicted": "database",
+      "line": 5,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 159,
+      "predicted": "database",
+      "line": 4,
+      "correct": true,
+      "exact": true
+    },
+    {
+      "case": 160,
+      "predicted": "memory",
+      "line": 7,
+      "correct": true,
+      "exact": true
+    }
+  ]
+}

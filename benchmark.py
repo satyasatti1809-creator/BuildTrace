@@ -4,7 +4,8 @@ import json
 import os
 import re
 from pathlib import Path
-from diagnosis import diagnose, numbered, RULES
+
+from diagnosis import RULES, diagnose, numbered
 
 cases = {
     "dependency": [
@@ -104,7 +105,7 @@ def evaluate(model=False):
         "abstained": sum(r["predicted"] == "unknown" for r in rows),
     }
     print(json.dumps(result, indent=2))
-    path = Path("model-results.json" if model else "rules-results.json")
+    path = Path("dev-results.json" if model else "rules-results.json")
     path.write_text(json.dumps(dict(summary=result, runs=rows), indent=2) + "\n", encoding="utf8")
 
 
