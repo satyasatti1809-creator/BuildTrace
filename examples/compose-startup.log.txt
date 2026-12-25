@@ -1,0 +1,4 @@
+2026-12-25T19:50:15.1741386Z  Container ledgerreplay-app-1 Started
+2026-12-25T19:50:15.1907133Z curl -fsS --retry 30 --retry-connrefused --retry-delay 4 http://localhost:8080/api/overview
+2026-12-25T19:50:15.2257271Z curl: (56) Recv failure: Connection reset by peer
+2026-12-25T19:50:15.2310052Z ##[error]Process completed with exit code 56.

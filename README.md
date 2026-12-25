@@ -10,6 +10,12 @@ Run `docker compose up --build` and open [localhost:8000](http://localhost:8000)
 
 The sample and default rules run without a model, cloud account or GitHub token. The app stores evidence in a local PostgreSQL volume. Use synthetic or sanitized data. The service has no user authentication and should stay bound to loopback.
 
+## A real failure to replay
+
+Paste [this four-line excerpt](examples/compose-startup.log.txt) into **Import build**. In [LedgerReplay’s first CI run](https://github.com/satyasatti1809-creator/LedgerReplay/actions/runs/51838863536), curl reported a reset roughly 52 ms after Docker marked the app container started. The initial classifier missed this error. A regression test now requires the network diagnosis to cite line 3, rather than the generic exit status on line 4.
+
+The log establishes a reset. The timing suggests a startup race. The [readiness check change](https://github.com/satyasatti1809-creator/LedgerReplay/commit/5972ffb) retries the read-only health probe on resets. This example is separate from the synthetic benchmark.
+
 ## Bring a real failed job
 
 Install Python 3.12 and GitHub CLI, sign into a repository you can read, and create a Python environment. With the Compose app running, run these commands from the project root. Replace the repository and run ID with your own.

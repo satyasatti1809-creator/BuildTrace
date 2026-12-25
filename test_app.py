@@ -30,6 +30,16 @@ def test_abstain():
     assert diagnose(numbered("job failed"), [], "")["category"] == "unknown"
 
 
+def test_compose_startup_regression():
+    from pathlib import Path
+
+    log = Path("examples/compose-startup.log.txt").read_text(encoding="utf-8")
+    finding = diagnose(numbered(log), [], "")
+    assert finding["category"] == "network"
+    assert finding["line"] == 3
+    assert finding["quote"].endswith("Connection reset by peer")
+
+
 def test_model_cannot_invent_line(monkeypatch):
     import httpx
 

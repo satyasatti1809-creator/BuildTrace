@@ -52,7 +52,7 @@ RULES = {
     "compile": r"syntaxerror|error ts\d+|cannot find symbol|compilation failed|unexpected token",
     "permissions": r"permission denied|accessdenied|forbidden|unauthorized|eacces",
     "memory": r"outofmemory|out of memory|oomkilled|heap limit|exit code 137",
-    "network": r"econnrefused|enotfound|could not resolve host|connection refused|dns lookup failed",
+    "network": r"econnrefused|enotfound|could not resolve host|connection refused|dns lookup failed|connection reset by peer",
 }
 TIPS = {
     "dependency": "Check the lockfile and reproduce the install in an empty environment.",
