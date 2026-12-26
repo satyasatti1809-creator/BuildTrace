@@ -1,0 +1,1527 @@
+{
+  "data_sha256": "cad0a7d09561ee602cf32cd80d82b7a1de2e273937bdd3343deb62c8193f2803",
+  "classifier_sha256": "f304a4eb3006565815cc68e56420ea541b5524a33b96464ed16eeefd9126e311",
+  "ollama": "0.40.22",
+  "model": "qwen2.5:3b",
+  "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "predictions": [
+    {
+      "case": 1,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "permissions",
+        130
+      ]
+    },
+    {
+      "case": 2,
+      "rules": [
+        "timeout",
+        53
+      ],
+      "model": [
+        "timeout",
+        52
+      ]
+    },
+    {
+      "case": 3,
+      "rules": [
+        "timeout",
+        308
+      ],
+      "model": [
+        "permissions",
+        12
+      ]
+    },
+    {
+      "case": 4,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "dependency",
+        253
+      ]
+    },
+    {
+      "case": 5,
+      "rules": [
+        "dependency",
+        166
+      ],
+      "model": [
+        "assertion",
+        295
+      ]
+    },
+    {
+      "case": 6,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "permissions",
+        6867
+      ]
+    },
+    {
+      "case": 7,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        27
+      ]
+    },
+    {
+      "case": 8,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        63
+      ]
+    },
+    {
+      "case": 9,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "permissions",
+        546
+      ]
+    },
+    {
+      "case": 10,
+      "rules": [
+        "assertion",
+        993
+      ],
+      "model": [
+        "permissions",
+        1218
+      ]
+    },
+    {
+      "case": 11,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 12,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 13,
+      "rules": [
+        "timeout",
+        85
+      ],
+      "model": [
+        "compile",
+        451
+      ]
+    },
+    {
+      "case": 14,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        1244
+      ]
+    },
+    {
+      "case": 15,
+      "rules": [
+        "timeout",
+        1
+      ],
+      "model": [
+        "assertion",
+        115
+      ]
+    },
+    {
+      "case": 16,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "dependency",
+        65
+      ]
+    },
+    {
+      "case": 17,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "dependency",
+        74
+      ]
+    },
+    {
+      "case": 18,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "dependency",
+        64
+      ]
+    },
+    {
+      "case": 19,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 20,
+      "rules": [
+        "timeout",
+        60
+      ],
+      "model": [
+        "permissions",
+        368
+      ]
+    },
+    {
+      "case": 21,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 22,
+      "rules": [
+        "timeout",
+        55
+      ],
+      "model": [
+        "permissions",
+        46
+      ]
+    },
+    {
+      "case": 23,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 24,
+      "rules": [
+        "assertion",
+        61
+      ],
+      "model": [
+        "compile",
+        73
+      ]
+    },
+    {
+      "case": 25,
+      "rules": [
+        "timeout",
+        32
+      ],
+      "model": [
+        "compile",
+        11
+      ]
+    },
+    {
+      "case": 26,
+      "rules": [
+        "timeout",
+        19
+      ],
+      "model": [
+        "permissions",
+        123
+      ]
+    },
+    {
+      "case": 27,
+      "rules": [
+        "assertion",
+        54
+      ],
+      "model": [
+        "compile",
+        53
+      ]
+    },
+    {
+      "case": 28,
+      "rules": [
+        "assertion",
+        32
+      ],
+      "model": [
+        "compile",
+        32
+      ]
+    },
+    {
+      "case": 29,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        294
+      ]
+    },
+    {
+      "case": 30,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        600
+      ]
+    },
+    {
+      "case": 31,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        666
+      ]
+    },
+    {
+      "case": 32,
+      "rules": [
+        "timeout",
+        477
+      ],
+      "model": [
+        "memory",
+        588
+      ]
+    },
+    {
+      "case": 33,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "network",
+        24
+      ]
+    },
+    {
+      "case": 34,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 35,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        44
+      ]
+    },
+    {
+      "case": 36,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 37,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 38,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        44
+      ]
+    },
+    {
+      "case": 39,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 40,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        15
+      ]
+    },
+    {
+      "case": 41,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "permissions",
+        98
+      ]
+    },
+    {
+      "case": 42,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "permissions",
+        98
+      ]
+    },
+    {
+      "case": 43,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "dependency",
+        1
+      ]
+    },
+    {
+      "case": 44,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        23
+      ]
+    },
+    {
+      "case": 45,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "permissions",
+        325
+      ]
+    },
+    {
+      "case": 46,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "permissions",
+        250
+      ]
+    },
+    {
+      "case": 47,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 48,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 49,
+      "rules": [
+        "timeout",
+        395
+      ],
+      "model": [
+        "compile",
+        1704
+      ]
+    },
+    {
+      "case": 50,
+      "rules": [
+        "timeout",
+        9
+      ],
+      "model": [
+        "dependency",
+        40
+      ]
+    },
+    {
+      "case": 51,
+      "rules": [
+        "timeout",
+        9
+      ],
+      "model": [
+        "dependency",
+        40
+      ]
+    },
+    {
+      "case": 52,
+      "rules": [
+        "timeout",
+        25
+      ],
+      "model": [
+        "compile",
+        49
+      ]
+    },
+    {
+      "case": 53,
+      "rules": [
+        "timeout",
+        34
+      ],
+      "model": [
+        "compile",
+        60
+      ]
+    },
+    {
+      "case": 54,
+      "rules": [
+        "timeout",
+        65
+      ],
+      "model": [
+        "network",
+        65
+      ]
+    },
+    {
+      "case": 55,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "dependency",
+        325
+      ]
+    },
+    {
+      "case": 56,
+      "rules": [
+        "dependency",
+        1915
+      ],
+      "model": [
+        "memory",
+        2063
+      ]
+    },
+    {
+      "case": 57,
+      "rules": [
+        "assertion",
+        382
+      ],
+      "model": [
+        "database",
+        471
+      ]
+    },
+    {
+      "case": 58,
+      "rules": [
+        "permissions",
+        78
+      ],
+      "model": [
+        "dependency",
+        904
+      ]
+    },
+    {
+      "case": 59,
+      "rules": [
+        "permissions",
+        77
+      ],
+      "model": [
+        "dependency",
+        897
+      ]
+    },
+    {
+      "case": 60,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        2842
+      ]
+    },
+    {
+      "case": 61,
+      "rules": [
+        "dependency",
+        2662
+      ],
+      "model": [
+        "compile",
+        2755
+      ]
+    },
+    {
+      "case": 62,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        3057
+      ]
+    },
+    {
+      "case": 63,
+      "rules": [
+        "permissions",
+        903
+      ],
+      "model": [
+        "compile",
+        5450
+      ]
+    },
+    {
+      "case": 64,
+      "rules": [
+        "permissions",
+        896
+      ],
+      "model": [
+        "compile",
+        18
+      ]
+    },
+    {
+      "case": 65,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        665
+      ]
+    },
+    {
+      "case": 66,
+      "rules": [
+        "permissions",
+        902
+      ],
+      "model": [
+        "compile",
+        48
+      ]
+    },
+    {
+      "case": 67,
+      "rules": [
+        "permissions",
+        924
+      ],
+      "model": [
+        "compile",
+        23
+      ]
+    },
+    {
+      "case": 68,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "network",
+        78
+      ]
+    },
+    {
+      "case": 69,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        19
+      ]
+    },
+    {
+      "case": 70,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "network",
+        74
+      ]
+    },
+    {
+      "case": 71,
+      "rules": [
+        "timeout",
+        12
+      ],
+      "model": [
+        "network",
+        1658
+      ]
+    },
+    {
+      "case": 72,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        17
+      ]
+    },
+    {
+      "case": 73,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "dependency",
+        110
+      ]
+    },
+    {
+      "case": 74,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "dependency",
+        153
+      ]
+    },
+    {
+      "case": 75,
+      "rules": [
+        "network",
+        97
+      ],
+      "model": [
+        "dependency",
+        105
+      ]
+    },
+    {
+      "case": 76,
+      "rules": [
+        "network",
+        137
+      ],
+      "model": [
+        "dependency",
+        153
+      ]
+    },
+    {
+      "case": 77,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "dependency",
+        115
+      ]
+    },
+    {
+      "case": 78,
+      "rules": [
+        "timeout",
+        408
+      ],
+      "model": [
+        "memory",
+        2233
+      ]
+    },
+    {
+      "case": 79,
+      "rules": [
+        "timeout",
+        991
+      ],
+      "model": [
+        "compile",
+        4801
+      ]
+    },
+    {
+      "case": 80,
+      "rules": [
+        "timeout",
+        404
+      ],
+      "model": [
+        "memory",
+        2236
+      ]
+    },
+    {
+      "case": 81,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "network",
+        236
+      ]
+    },
+    {
+      "case": 82,
+      "rules": [
+        "timeout",
+        1728
+      ],
+      "model": [
+        "dependency",
+        4508
+      ]
+    },
+    {
+      "case": 83,
+      "rules": [
+        "assertion",
+        88
+      ],
+      "model": [
+        "assertion",
+        93
+      ]
+    },
+    {
+      "case": 84,
+      "rules": [
+        "assertion",
+        168
+      ],
+      "model": [
+        "assertion",
+        191
+      ]
+    },
+    {
+      "case": 85,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "network",
+        48
+      ]
+    },
+    {
+      "case": 86,
+      "rules": [
+        "timeout",
+        27
+      ],
+      "model": [
+        "compile",
+        13
+      ]
+    },
+    {
+      "case": 87,
+      "rules": [
+        "timeout",
+        14
+      ],
+      "model": [
+        "memory",
+        10317
+      ]
+    },
+    {
+      "case": 88,
+      "rules": [
+        "timeout",
+        19
+      ],
+      "model": [
+        "compile",
+        6
+      ]
+    },
+    {
+      "case": 89,
+      "rules": [
+        "timeout",
+        9
+      ],
+      "model": [
+        "compile",
+        11
+      ]
+    },
+    {
+      "case": 90,
+      "rules": [
+        "timeout",
+        8
+      ],
+      "model": [
+        "network",
+        18
+      ]
+    },
+    {
+      "case": 91,
+      "rules": [
+        "timeout",
+        31
+      ],
+      "model": [
+        "memory",
+        125
+      ]
+    },
+    {
+      "case": 92,
+      "rules": [
+        "timeout",
+        45
+      ],
+      "model": [
+        "permissions",
+        60
+      ]
+    },
+    {
+      "case": 93,
+      "rules": [
+        "timeout",
+        8
+      ],
+      "model": [
+        "compile",
+        233
+      ]
+    },
+    {
+      "case": 94,
+      "rules": [
+        "timeout",
+        8
+      ],
+      "model": [
+        "compile",
+        252
+      ]
+    },
+    {
+      "case": 95,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "permissions",
+        128
+      ]
+    },
+    {
+      "case": 96,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "permissions",
+        1098
+      ]
+    },
+    {
+      "case": 97,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "dependency",
+        186
+      ]
+    },
+    {
+      "case": 98,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        25
+      ]
+    },
+    {
+      "case": 99,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "timeout",
+        25
+      ]
+    },
+    {
+      "case": 100,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        25
+      ]
+    },
+    {
+      "case": 101,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        28
+      ]
+    },
+    {
+      "case": 102,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        29
+      ]
+    },
+    {
+      "case": 103,
+      "rules": [
+        "dependency",
+        4430
+      ],
+      "model": [
+        "compile",
+        7026
+      ]
+    },
+    {
+      "case": 104,
+      "rules": [
+        "assertion",
+        2642
+      ],
+      "model": [
+        "permissions",
+        12
+      ]
+    },
+    {
+      "case": 105,
+      "rules": [
+        "dependency",
+        181
+      ],
+      "model": [
+        "permissions",
+        8617
+      ]
+    },
+    {
+      "case": 106,
+      "rules": [
+        "network",
+        782
+      ],
+      "model": [
+        "assertion",
+        7487
+      ]
+    },
+    {
+      "case": 107,
+      "rules": [
+        "network",
+        1801
+      ],
+      "model": [
+        "compile",
+        10
+      ]
+    },
+    {
+      "case": 108,
+      "rules": [
+        "compile",
+        16
+      ],
+      "model": [
+        "compile",
+        16
+      ]
+    },
+    {
+      "case": 109,
+      "rules": [
+        "assertion",
+        71
+      ],
+      "model": [
+        "assertion",
+        75
+      ]
+    },
+    {
+      "case": 110,
+      "rules": [
+        "timeout",
+        53
+      ],
+      "model": [
+        "memory",
+        591
+      ]
+    },
+    {
+      "case": 111,
+      "rules": [
+        "timeout",
+        77
+      ],
+      "model": [
+        "compile",
+        5
+      ]
+    },
+    {
+      "case": 112,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        124
+      ]
+    },
+    {
+      "case": 113,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        7
+      ]
+    },
+    {
+      "case": 114,
+      "rules": [
+        "assertion",
+        65
+      ],
+      "model": [
+        "memory",
+        99
+      ]
+    },
+    {
+      "case": 115,
+      "rules": [
+        "assertion",
+        63
+      ],
+      "model": [
+        "memory",
+        63
+      ]
+    },
+    {
+      "case": 116,
+      "rules": [
+        "assertion",
+        63
+      ],
+      "model": [
+        "memory",
+        63
+      ]
+    },
+    {
+      "case": 117,
+      "rules": [
+        "assertion",
+        63
+      ],
+      "model": [
+        "memory",
+        76
+      ]
+    },
+    {
+      "case": 118,
+      "rules": [
+        "timeout",
+        488
+      ],
+      "model": [
+        "permissions",
+        12
+      ]
+    },
+    {
+      "case": 119,
+      "rules": [
+        "timeout",
+        33
+      ],
+      "model": [
+        "compile",
+        10
+      ]
+    },
+    {
+      "case": 120,
+      "rules": [
+        "timeout",
+        254
+      ],
+      "model": [
+        "permissions",
+        1005
+      ]
+    },
+    {
+      "case": 121,
+      "rules": [
+        "compile",
+        1043
+      ],
+      "model": [
+        "compile",
+        42
+      ]
+    },
+    {
+      "case": 122,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 123,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "dependency",
+        133
+      ]
+    },
+    {
+      "case": 124,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        185
+      ]
+    },
+    {
+      "case": 125,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "dependency",
+        133
+      ]
+    },
+    {
+      "case": 126,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "dependency",
+        133
+      ]
+    },
+    {
+      "case": 127,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "dependency",
+        133
+      ]
+    },
+    {
+      "case": 128,
+      "rules": [
+        "timeout",
+        19
+      ],
+      "model": [
+        "compile",
+        3496
+      ]
+    },
+    {
+      "case": 129,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        95
+      ]
+    },
+    {
+      "case": 130,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 131,
+      "rules": [
+        "timeout",
+        14
+      ],
+      "model": [
+        "compile",
+        1878
+      ]
+    },
+    {
+      "case": 132,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 133,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        198
+      ]
+    },
+    {
+      "case": 134,
+      "rules": [
+        "timeout",
+        281
+      ],
+      "model": [
+        "memory",
+        7
+      ]
+    },
+    {
+      "case": 135,
+      "rules": [
+        "timeout",
+        281
+      ],
+      "model": [
+        "memory",
+        5414
+      ]
+    },
+    {
+      "case": 136,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        218
+      ]
+    },
+    {
+      "case": 137,
+      "rules": [
+        "timeout",
+        501
+      ],
+      "model": [
+        "compile",
+        13
+      ]
+    },
+    {
+      "case": 138,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "memory",
+        157
+      ]
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+[
+  {
+    "case": 1,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 5344
+  },
+  {
+    "case": 2,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 3,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 5155
+  },
+  {
+    "case": 4,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 17484
+  },
+  {
+    "case": 5,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 6988
+  },
+  {
+    "case": 6,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 9869
+  },
+  {
+    "case": 7,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 8,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 9,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 4688
+  },
+  {
+    "case": 10,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 5551
+  },
+  {
+    "case": 11,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 7028
+  },
+  {
+    "case": 12,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 13,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 5083
+  },
+  {
+    "case": 14,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 7011
+  },
+  {
+    "case": 15,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 4495
+  },
+  {
+    "case": 16,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 17,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 18,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 19,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 20,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 6480
+  },
+  {
+    "case": 21,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 22,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 5346
+  },
+  {
+    "case": 23,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 24,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 6666
+  },
+  {
+    "case": 25,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 5684
+  },
+  {
+    "case": 26,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 6685
+  },
+  {
+    "case": 27,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 6795
+  },
+  {
+    "case": 28,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 5750
+  },
+  {
+    "case": 29,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 6176
+  },
+  {
+    "case": 30,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 6519
+  },
+  {
+    "case": 31,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 6570
+  },
+  {
+    "case": 32,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 6018
+  },
+  {
+    "case": 33,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 34,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 35,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 36,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 37,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 38,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 39,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 40,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 41,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 42,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 43,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 44,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 45,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 6838
+  },
+  {
+    "case": 46,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 6424
+  },
+  {
+    "case": 47,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 48,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 49,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 9171
+  },
+  {
+    "case": 50,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 51,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 52,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 53,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 54,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 55,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 9878
+  },
+  {
+    "case": 56,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 5927
+  },
+  {
+    "case": 57,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 4812
+  },
+  {
+    "case": 58,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 12629
+  },
+  {
+    "case": 59,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 12743
+  },
+  {
+    "case": 60,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 5923
+  },
+  {
+    "case": 61,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 8516
+  },
+  {
+    "case": 62,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 7231
+  },
+  {
+    "case": 63,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 4569
+  },
+  {
+    "case": 64,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 4779
+  },
+  {
+    "case": 65,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 5444
+  },
+  {
+    "case": 66,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 4895
+  },
+  {
+    "case": 67,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 4826
+  },
+  {
+    "case": 68,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 69,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 70,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 71,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 72,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 73,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 5764
+  },
+  {
+    "case": 74,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 8450
+  },
+  {
+    "case": 75,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 6052
+  },
+  {
+    "case": 76,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 8540
+  },
+  {
+    "case": 77,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 5922
+  },
+  {
+    "case": 78,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 6513
+  },
+  {
+    "case": 79,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 7902
+  },
+  {
+    "case": 80,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 6345
+  },
+  {
+    "case": 81,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 4830
+  },
+  {
+    "case": 82,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 12517
+  },
+  {
+    "case": 83,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 84,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 8008
+  },
+  {
+    "case": 85,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 86,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 6764
+  },
+  {
+    "case": 87,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 5492
+  },
+  {
+    "case": 88,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 5475
+  },
+  {
+    "case": 89,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 5359
+  },
+  {
+    "case": 90,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 91,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 4589
+  },
+  {
+    "case": 92,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 93,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 7345
+  },
+  {
+    "case": 94,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 7371
+  },
+  {
+    "case": 95,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 4173
+  },
+  {
+    "case": 96,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 9289
+  },
+  {
+    "case": 97,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 9984
+  },
+  {
+    "case": 98,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 99,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 100,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 101,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 102,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 103,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 7665
+  },
+  {
+    "case": 104,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 6611
+  },
+  {
+    "case": 105,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 7381
+  },
+  {
+    "case": 106,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 6294
+  },
+  {
+    "case": 107,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 6468
+  },
+  {
+    "case": 108,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 109,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 110,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 6785
+  },
+  {
+    "case": 111,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 112,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 6254
+  },
+  {
+    "case": 113,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 114,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 5930
+  },
+  {
+    "case": 115,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 4586
+  },
+  {
+    "case": 116,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 4726
+  },
+  {
+    "case": 117,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 5809
+  },
+  {
+    "case": 118,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 9955
+  },
+  {
+    "case": 119,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 8352
+  },
+  {
+    "case": 120,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 4589
+  },
+  {
+    "case": 121,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 7219
+  },
+  {
+    "case": 122,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 123,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 124,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 4679
+  },
+  {
+    "case": 125,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 126,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 127,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 128,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 5941
+  },
+  {
+    "case": 129,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 4604
+  },
+  {
+    "case": 130,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 131,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 7598
+  },
+  {
+    "case": 132,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": null
+  },
+  {
+    "case": 133,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 5161
+  },
+  {
+    "case": 134,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 9790
+  },
+  {
+    "case": 135,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 10031
+  },
+  {
+    "case": 136,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 5315
+  },
+  {
+    "case": 137,
+    "reference_in_candidates": false,
+    "truncated_from_tokens": 11059
+  },
+  {
+    "case": 138,
+    "reference_in_candidates": true,
+    "truncated_from_tokens": 6553
+  }
+]

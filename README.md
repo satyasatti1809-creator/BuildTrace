@@ -2,9 +2,16 @@
 
 Trace a failed GitHub Actions job back to a specific log line. Inspect the source diff and failed OpenTelemetry spans, then approve or reject the diagnostic note. The app never executes a suggested command.
 
-**Local model evaluation** · Qwen 2.5 3B identified **156/160 failure categories (97.5%)** and returned the **correct category and exact source line in 147/160 cases (91.9%)** on a synthetic CI dataset. [Inspect the cases](evaluation/cases.json) · [Review the predictions](evaluation/model.json)
+**138 failed GitHub Actions jobs from 30 repositories** · Qwen 2.5 3B identified more supported failures than the rules baseline. Rules cited the right line slightly more often and were much better at declining unsupported cases. [Every prediction and source job](evaluation/REAL.md) · [Method and limitations](evaluation/METHOD.md)
 
-On [five short public CI excerpts](#public-ci-excerpts), the model matched 3/5 labels and the rules matched 4/5. Both evaluations score log classification only.
+| Real CI results | Qwen 2.5 3B | Rules |
+| --- | ---: | ---: |
+| Correct category on supported jobs | 31/73 (42.5%) | 19/73 (26.0%) |
+| Correct category and reference line | 12/73 (16.4%) | 13/73 (17.8%) |
+| Correct abstention on unclear or unsupported jobs | 14/65 (21.5%) | 46/65 (70.8%) |
+| Overall agreement, including abstentions | 45/138 (32.6%) | 65/138 (47.1%) |
+
+These are log classifier results against AI-assigned labels frozen before inference. The [synthetic benchmark](#synthetic-benchmark) gave Qwen 156/160 correct categories (97.5%). That figure overstates how well it handled these real logs.
 
 ![Default rules identify the database error, then a reviewer checks spans and the diff before approving the note](walkthrough.gif)
 
@@ -67,6 +74,18 @@ Refresh the UI, inspect the new billing query span and click **Analyze again**. 
 With Ollama and a local model available, set `OLLAMA_URL` to the base URL reachable from the app, for example `http://host.docker.internal:11434` on Docker Desktop. Set `MODEL=qwen2.5:3b` and recreate the app. The app filters blank lines and explicitly recovered attempts. For long logs it sends the first 50 and last 200 remaining lines, up to 480 characters per line, plus up to 12 failing spans and 4,000 diff characters. Only point this at a trusted service. The host receives those excerpts.
 
 ## What the benchmark showed
+
+### Real failed steps
+
+Qwen identified 14 of 16 dependency failures, while rules missed all 16. Rules identified all seven timeouts, while Qwen identified one. In [this pytest job](https://github.com/pytest-dev/pytest/actions/runs/51093775783/job/157770910068) both identified a timeout. Qwen cited line 52, one line before the diagnostic on line 53. Only the rules earned strict citation credit.
+
+The bigger issue was overconfidence. Qwen assigned a category to 51 of 65 unsupported or unclear jobs. A reviewer should check the evidence before using a suggestion. Rules remain the default.
+
+The existing line filter omitted the reference from 12 of 73 supported inputs. Ollama also truncated 84 of 138 prompts. Among supported jobs, Qwen matched 15/55 categories with truncation and 16/18 without. The groups differ in length and content, so this comparison cannot isolate the effect of truncation.
+
+The evaluation calls the classifier directly. Twenty logs exceeded the web upload limit. Within the limit, Qwen classified 29/60 supported cases correctly and rules classified 17/60. The [full report](evaluation/REAL.md) includes every miss. The [reproduction notes](evaluation/METHOD.md) explain the label choices, repeated failure patterns and how to rescore offline.
+
+### Synthetic benchmark
 
 The [revised classifier](diagnosis.py) defines the eight categories in the prompt, distinguishes root causes from secondary failures and constrains citations to original line numbers that were actually sent to the model. The local model chooses the category. There is no rules-based fallback or model fine-tuning in these scores.
 
