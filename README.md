@@ -4,7 +4,11 @@ Trace a failed GitHub Actions job back to a specific log line. Inspect the sourc
 
 **Local model evaluation** · Qwen 2.5 3B identified **156/160 failure categories (97.5%)** and returned the **correct category and exact source line in 147/160 cases (91.9%)** on a synthetic CI dataset. [Inspect the cases](evaluation/cases.json) · [Review the predictions](evaluation/model.json)
 
-![BuildTrace reviewing a missing database relation](dashboard.png)
+On [five short public CI excerpts](#public-ci-excerpts), the model matched 3/5 labels and the rules matched 4/5. Both evaluations score log classification only.
+
+![Default rules identify the database error, then a reviewer checks spans and the diff before approving the note](walkthrough.gif)
+
+[Still image](dashboard.png) · [Architecture](#how-evidence-reaches-a-reviewer) · [Evaluation](#what-the-benchmark-showed) · [MIT](LICENSE)
 
 ## Try a failure locally
 
@@ -31,10 +35,32 @@ Both file arguments are optional. The importer reads failed logs with `gh run vi
 
 ## How evidence reaches a reviewer
 
-1. FastAPI records immutable input evidence in PostgreSQL and assigns a random run ID.
-2. The investigator calls the FastMCP tools `log_lines`, `failed_spans` and `source_diff` in process. Run `python diagnosis.py` with DATABASE_URL set to expose the same read-only tools over MCP stdio.
+```mermaid
+flowchart LR
+    GH[GitHub Actions logs and diff] --> API[FastAPI]
+    SDK[OTLP exporter] --> API
+    API --> DB[(PostgreSQL)]
+    DB --> T[FastMCP tools]
+    T <-->|Read evidence| I[Investigator]
+    I --> UI[React review]
+    UI -->|Approval| H[Diagnostic handoff]
+```
+
+1. FastAPI stores the job and sanitized evidence in PostgreSQL. A run ID links later traces to that job.
+2. The investigator reads `log_lines`. In model mode, Qwen can request `failed_spans`, request `source_diff` or finish. It sees the last 24 log lines and reconsiders after each tool result. Only available sources can be selected, each at most once. The rules path reads all available sources. The UI shows the actual calls. Run `python diagnosis.py` with DATABASE_URL set to expose the same read-only FastMCP tools over stdio.
 3. The default classifier prioritizes errors corroborated by failed spans and changed tokens. It discounts recovered warnings. The alternative local model uses structured output to choose one category and a line number. The app copies the quote from the log and rejects invalid references.
 4. Reviewers can approve or reject a finding. The handoff endpoint returns HTTP 403 until approval. A person still has to act on the note.
+
+### Send a live trace
+
+Load the sample, open **Spans → Connect an OTLP exporter**, then copy the run ID. In a Python environment on the host, run the [SDK example](examples/export_span.py) with that ID.
+
+```sh
+pip install opentelemetry-sdk opentelemetry-exporter-otlp-proto-http
+python examples/export_span.py RUN_ID
+```
+
+Refresh the UI, inspect the new billing query span and click **Analyze again**. The receiver accepts uncompressed OTLP/HTTP protobuf or JSON at `POST /v1/traces` with the `X-BuildTrace-Run-ID` header. It retains span IDs, names and status summaries, up to 500 spans per run and 1 MiB per request. Newly received spans invalidate the old finding and its approval. Replaying the same live trace and span IDs preserves both. The endpoint is intended for trusted local use.
 
 ### Optional local inference
 
@@ -52,6 +78,20 @@ The [revised classifier](diagnosis.py) defines the eight categories in the promp
 | [Revised Qwen pipeline](evaluation/model.json) | **156/160 (97.5%)** | **147/160 (91.88%)** |
 
 The category score rose **18.75 percentage points** on identical inputs with the same model digest. The revision corrected 34 prior errors and introduced four new ones. Two assertion failures and two timeouts were mislabeled. Another nine cases got the category right but cited a different line. For example, [case 80](evaluation/cases.json) describes a read timeout that the model classified as a network failure.
+
+### Public CI excerpts
+
+These [five short excerpts](evaluation/public-jobs.json) come from failed GitHub Actions jobs. Each source URL links to its job. Timestamps, unrelated output and a fork name were removed, and some lines were shortened. The labels were set before running either classifier. A missing workflow artifact and a coverage workflow configuration error fall outside the eight supported categories, so their expected answer is **unknown**.
+
+| Job | Expected | Rules | Qwen 2.5 3B |
+| --- | --- | --- | --- |
+| pytest | Assertion, line 1 | Assertion, line 1 | Compile, line 1 |
+| Pydantic | Unknown | Unknown | Unknown |
+| FastAPI | Unknown | Unknown | Assertion, line 2 |
+| Flask | Compile, line 1 | Unknown | Compile, line 1 |
+| Vite | Timeout, line 2 | Timeout, line 2 | Timeout, line 3 |
+
+Counting correct abstentions, rules matched 4/5 categories and Qwen matched 3/5. Of the three cases with an expected line, rules matched both category and line twice and Qwen once. This small, curated sample illustrates errors that the synthetic suite misses. Neither suite measures the planner or full-job performance. [Saved predictions](evaluation/public-predictions.json) · [Replay script](public_jobs.py)
 
 ### Dataset and limitations
 
@@ -71,12 +111,13 @@ python evaluate.py rules
 export OLLAMA_URL=http://127.0.0.1:11434
 export MODEL=qwen2.5:3b
 python evaluate.py model
+python public_jobs.py
 python -c "import pathlib,subprocess; pathlib.Path('original_diagnosis.py').write_bytes(subprocess.check_output(['git','show','a0a92a5:diagnosis.py']))"
 python evaluate.py original
 python -m pytest -q test_evaluation.py
 ```
 
-Each engine writes a report with per-case predictions and the SHA-256 of the input file. Model reports also record the Ollama version and model digest. CI replays the two deterministic classifiers and recomputes all four scores from saved predictions. Live inference ran locally and may vary with runtime and model versions.
+For the synthetic suite, each engine writes a report with per-case predictions and the SHA-256 of the input file. Model reports also record the Ollama version and model digest. CI replays the two deterministic classifiers and recomputes all four scores from saved predictions. Live inference ran locally and may vary with runtime and model versions.
 
 ## Development
 

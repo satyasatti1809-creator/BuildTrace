@@ -1,0 +1,46 @@
+{
+  "rules": [
+    {
+      "category": "assertion",
+      "line": 1
+    },
+    {
+      "category": "unknown",
+      "line": null
+    },
+    {
+      "category": "unknown",
+      "line": null
+    },
+    {
+      "category": "unknown",
+      "line": null
+    },
+    {
+      "category": "timeout",
+      "line": 2
+    }
+  ],
+  "qwen2.5:3b": [
+    {
+      "category": "compile",
+      "line": 1
+    },
+    {
+      "category": "unknown",
+      "line": null
+    },
+    {
+      "category": "assertion",
+      "line": 2
+    },
+    {
+      "category": "compile",
+      "line": 1
+    },
+    {
+      "category": "timeout",
+      "line": 3
+    }
+  ]
+}

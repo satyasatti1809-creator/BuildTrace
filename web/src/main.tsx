@@ -17,11 +17,13 @@ type Run = {
   job: string;
   created: string;
   review: string;
+  revision: number;
   result: null | {
     category: string;
     line: number | null;
     quote: string;
     engine: string;
+    tools?: string[];
     action: string;
   };
 };
@@ -114,7 +116,7 @@ function App() {
     return () => {
       ok = false;
     };
-  }, [id]);
+  }, [id, item?.revision]);
   async function send(path: string, body: object) {
     wait(true);
     msg("");
@@ -245,9 +247,15 @@ function App() {
                     ? result.category === "unknown"
                       ? "Insufficient evidence"
                       : result.category + " failure"
-                    : "Analysis unavailable"}
+                    : "Analysis required"}
                 </h2>
                 <p>{result?.action}</p>
+                {result?.tools && (
+                  <small>Evidence · {result.tools.join(" → ")}</small>
+                )}
+                {!result && (
+                  <p>Run analysis on the latest evidence before review.</p>
+                )}
                 {result?.line && (
                   <code>
                     Line {result.line} · {result.quote}
@@ -259,7 +267,12 @@ function App() {
                     <>
                       <button
                         disabled={waiting}
-                        onClick={() => send("/" + id + "/rejected", {})}
+                        onClick={() =>
+                          send(
+                            "/" + id + "/rejected?revision=" + item.revision,
+                            {},
+                          )
+                        }
                       >
                         <X />
                         Reject
@@ -267,7 +280,12 @@ function App() {
                       <button
                         disabled={waiting}
                         className="primary"
-                        onClick={() => send("/" + id + "/approved", {})}
+                        onClick={() =>
+                          send(
+                            "/" + id + "/approved?revision=" + item.revision,
+                            {},
+                          )
+                        }
                       >
                         <Check />
                         Approve handoff
@@ -308,6 +326,16 @@ function App() {
                     </button>
                   ))}
                 </nav>
+                {tab === "Spans" && (
+                  <details>
+                    <summary>Connect an OTLP exporter</summary>
+                    <pre>{`POST ${window.location.origin}/v1/traces\nX-BuildTrace-Run-ID: ${id}`}</pre>
+                    <p>
+                      Send uncompressed JSON or protobuf. Refresh after export,
+                      then analyze again.
+                    </p>
+                  </details>
+                )}
                 {ev && tab === "Log" && (
                   <div className="log">
                     {ev.log.split("\n").map((t, i) => (
