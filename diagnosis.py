@@ -216,7 +216,7 @@ SIGNALS = {
     "assertion": r"assertion(?:error|failed|failedError)|\bassertion .*failed|^E\s+assert |(?:expected|expect\().*(?:received|to be |toequal|tobe\(|tohave|tomatch|but got)|snapshot .*mismatch|snapshot assertion|did not raise|conditionnotsatisfiederror|images not close|failed: nomatch|comparisonfailure|assert failed|^[-]{3,} expected:|expected .* got ",
     "timeout": r"timed? out|deadline exceeded|timeout(?:exception|error):|timeout exceeded|exceeded timeout|due to timeout|timeout waiting|timeout \d+ms exceeded|failed: timeout|time limit exceeded",
 }
-COMPILED = [(k, re.compile(v, re.I)) for k, v in SIGNALS.items()]
+COMPILED = [(k, re.compile(v, re.IGNORECASE)) for k, v in SIGNALS.items()]
 
 
 def ranked(lines, spans=(), diff=""):
@@ -226,15 +226,15 @@ def ranked(lines, spans=(), diff=""):
         if not text or re.search(
             r"^(?:##\[group\]|##\[command\]|[+$] |echo |if |run |shell:|at |# )|passed on retry|recovered|ignored warning|retry succeeded|##\[warning\]",
             text,
-            re.I,
+            re.IGNORECASE,
         ):
             continue
         for label, pattern in COMPILED:
             if pattern.search(text):
                 score = 5
-                if re.search(r"^E\s+|##\[error\]|error[:\[]|exception:|^assertion|^fatal", text, re.I):
+                if re.search(r"^E\s+|##\[error\]|error[:\[]|exception:|^assertion|^fatal", text, re.IGNORECASE):
                     score += 2
-                if re.search(r"^FAILED |warning|retrying|^test .* \.\.\. ok|^\d+ \|", text, re.I):
+                if re.search(r"^FAILED |warning|retrying|^test .* \.\.\. ok|^\d+ \|", text, re.IGNORECASE):
                     score -= 4
                 if any(pattern.search(s["message"]) for s in spans[:12]):
                     score += 3

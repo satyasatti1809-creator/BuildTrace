@@ -21,13 +21,16 @@ MODEL = "qwen2.5:3b"
 SOURCE = re.compile(r"https://github\.com/([\w.-]+/[\w.-]+)/actions/runs/(\d+)/job/(\d+)")
 
 
-def load_lines(case, directory):
+def load_lines(case, directory, *, fresh=False):
     repo, _, job = SOURCE.fullmatch(case["source"]).groups()
     if directory:
         data = (directory / (job + ".txt")).read_bytes()
     else:
         data = subprocess.check_output(["gh", "api", f"repos/{repo}/actions/jobs/{job}/logs"])
-    lines = [clean(s) for s in step_lines(data.decode("utf-8-sig", "replace"), case["start"], case["end"])]
+    raw = step_lines(data.decode("utf-8-sig", "replace"), case["start"], case["end"])
+    if fresh:
+        raw = [re.sub(r"(?i)(--(?:token|password|secret|api-key)[ =]+)\S+", r"\1[filtered]", s) for s in raw]
+    lines = [clean(s) for s in raw]
     if fingerprint(lines) != case["sha256"]:
         raise ValueError(f"Input mismatch for case {case['case']}")
     return [{"line": i, "text": t} for i, t in enumerate(lines, 1)]

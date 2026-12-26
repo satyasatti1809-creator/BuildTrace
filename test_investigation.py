@@ -79,8 +79,8 @@ def test_bounded_planning(monkeypatch, choices, expected):
     async def tool(name, args):
         calls.append(name)
         return {
-            "log_lines": [{"text": "SQLSTATE"}],
-            "failed_spans": [{"failed": True}],
+            "log_lines": [{"line": 1, "text": "SQLSTATE"}],
+            "failed_spans": [{"failed": True, "message": "SQLSTATE"}],
             "source_diff": "patch",
         }[name]
 

@@ -2,16 +2,18 @@
 
 Trace a failed GitHub Actions job back to a specific log line. Inspect the source diff and failed OpenTelemetry spans, then approve or reject the diagnostic note. The app never executes a suggested command.
 
-**138 failed GitHub Actions jobs from 30 repositories** · Qwen 2.5 3B identified more supported failures than the rules baseline. Rules cited the right line slightly more often and were much better at declining unsupported cases. [Every prediction and source job](evaluation/REAL.md) · [Method and limitations](evaluation/METHOD.md)
+**120 fresh failed jobs from 24 repositories** · The new default scans the full log for diagnostic evidence and declines weak or conflicting matches. It agreed with 97 of 120 reference labels, up from 70 for the previous rules on the same inputs. [Every job and prediction](evaluation/FRESH.md) · [Method and replay](evaluation/FRESH-METHOD.md)
 
-| Real CI results | Qwen 2.5 3B | Rules |
-| --- | ---: | ---: |
-| Correct category on supported jobs | 31/73 (42.5%) | 19/73 (26.0%) |
-| Correct category and reference line | 12/73 (16.4%) | 13/73 (17.8%) |
-| Correct abstention on unclear or unsupported jobs | 14/65 (21.5%) | 46/65 (70.8%) |
-| Overall agreement, including abstentions | 45/138 (32.6%) | 65/138 (47.1%) |
+| Fresh CI comparison | Old rules | Old Qwen | Ranked (default) | Ranked + Qwen |
+| --- | ---: | ---: | ---: | ---: |
+| Overall agreement including correct abstentions | 58.3% | 30.8% | **80.8%** | 79.2% |
+| Correct category on 66 supported failures | 26 | 27 | **45** | **45** |
+| Correct category and exact line | 17 | 8 | **33** | **33** |
+| Correctly declined out of 54 unclear or unsupported cases | 44 | 10 | **52** | 50 |
 
-These are log classifier results against AI-assigned labels frozen before inference. The [synthetic benchmark](#synthetic-benchmark) gave Qwen 156/160 correct categories (97.5%). That figure overstates how well it handled these real logs.
+The default caught 27/29 assertion failures but only 1/7 compiler failures. Qwen identified all seven compiler failures in the old pipeline. The new tie-breaker ran twice and misclassified both runner shutdowns as assertions (cases 78 and 80). It remains optional.
+
+These results measure log classification against AI-assigned references frozen before scoring. Similar errors recur across commits. The [earlier 138-job study](evaluation/REAL.md) informed development. The [synthetic evaluation](#synthetic-benchmark) is separate.
 
 ![Default rules identify the database error, then a reviewer checks spans and the diff before approving the note](walkthrough.gif)
 
@@ -54,8 +56,8 @@ flowchart LR
 ```
 
 1. FastAPI stores the job and sanitized evidence in PostgreSQL. A run ID links later traces to that job.
-2. The investigator reads `log_lines`. In model mode, Qwen can request `failed_spans`, request `source_diff` or finish. It sees the last 24 log lines and reconsiders after each tool result. Only available sources can be selected, each at most once. The rules path reads all available sources. The UI shows the actual calls. Run `python diagnosis.py` with DATABASE_URL set to expose the same read-only FastMCP tools over stdio.
-3. The default classifier prioritizes errors corroborated by failed spans and changed tokens. It discounts recovered warnings. The alternative local model uses structured output to choose one category and a line number. The app copies the quote from the log and rejects invalid references.
+2. The investigator reads `log_lines`. In model mode, Qwen can request `failed_spans`, request `source_diff` or finish. It sees up to six ranked log excerpts and reconsiders after each tool result. Only available sources can be selected, each at most once. The rules path reads all available sources. The UI shows the actual calls. Run `python diagnosis.py` with DATABASE_URL set to expose the same read-only FastMCP tools over stdio.
+3. The default classifier prioritizes errors corroborated by failed spans and changed tokens. It discounts recovered warnings. In model mode Qwen can break a tie between strongly supported causes. The app copies the quote from the log and rejects invalid references.
 4. Reviewers can approve or reject a finding. The handoff endpoint returns HTTP 403 until approval. A person still has to act on the note.
 
 ### Send a live trace
@@ -71,15 +73,15 @@ Refresh the UI, inspect the new billing query span and click **Analyze again**. 
 
 ### Optional local inference
 
-With Ollama and a local model available, set `OLLAMA_URL` to the base URL reachable from the app, for example `http://host.docker.internal:11434` on Docker Desktop. Set `MODEL=qwen2.5:3b` and recreate the app. The app filters blank lines and explicitly recovered attempts. For long logs it sends the first 50 and last 200 remaining lines, up to 480 characters per line, plus up to 12 failing spans and 4,000 diff characters. Only point this at a trusted service. The host receives those excerpts.
+With Ollama and a local model available, set `OLLAMA_URL` to the base URL reachable from the app, for example `http://host.docker.internal:11434` on Docker Desktop. Set `MODEL=qwen2.5:3b` and recreate the app. The planner receives up to six 130-character log excerpts, up to three short span messages and up to 400 diff characters. The classifier asks Qwen to resolve competing signals with up to six 150-character excerpts. Only point this at a trusted service. The host receives those excerpts.
 
 ## What the benchmark showed
 
-### Real failed steps
+### Original classifiers on 138 failed steps
 
 Qwen identified 14 of 16 dependency failures, while rules missed all 16. Rules identified all seven timeouts, while Qwen identified one. In [this pytest job](https://github.com/pytest-dev/pytest/actions/runs/51093775783/job/157770910068) both identified a timeout. Qwen cited line 52, one line before the diagnostic on line 53. Only the rules earned strict citation credit.
 
-The bigger issue was overconfidence. Qwen assigned a category to 51 of 65 unsupported or unclear jobs. A reviewer should check the evidence before using a suggestion. Rules remain the default.
+The bigger issue was overconfidence. Qwen assigned a category to 51 of 65 unsupported or unclear jobs. A reviewer should check the evidence before using a suggestion. The current default uses ranked evidence and requires no model.
 
 The existing line filter omitted the reference from 12 of 73 supported inputs. Ollama also truncated 84 of 138 prompts. Among supported jobs, Qwen matched 15/55 categories with truncation and 16/18 without. The groups differ in length and content, so this comparison cannot isolate the effect of truncation.
 
@@ -87,7 +89,7 @@ The evaluation calls the classifier directly. Twenty logs exceeded the web uploa
 
 ### Synthetic benchmark
 
-The [revised classifier](diagnosis.py) defines the eight categories in the prompt, distinguishes root causes from secondary failures and constrains citations to original line numbers that were actually sent to the model. The local model chooses the category. There is no rules-based fallback or model fine-tuning in these scores.
+The [earlier Qwen classifier](diagnosis.py) defines the eight categories in the prompt, distinguishes root causes from secondary failures and constrains citations to original line numbers that were actually sent to the model. The local model chooses the category. There is no rules-based fallback or model fine-tuning in these scores.
 
 | Method | Category correct | Correct category and exact line |
 | --- | ---: | ---: |

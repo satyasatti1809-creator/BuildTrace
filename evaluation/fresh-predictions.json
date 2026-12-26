@@ -1,0 +1,2288 @@
+{
+  "model": "qwen2.5:3b",
+  "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "ollama": "0.40.22",
+  "data_sha256": "1388a31bcf0b4308249435d21eeff7cdf058bb439c496b7cdce38779ae4e1626",
+  "predictions": [
+    {
+      "case": 1,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 2,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "assertion",
+        182
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 3,
+      "rules": [
+        "permissions",
+        50
+      ],
+      "model": [
+        "dependency",
+        22
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 4,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "assertion",
+        181
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 5,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ],
+      "ranked": [
+        "assertion",
+        131
+      ],
+      "hybrid": [
+        "assertion",
+        131
+      ]
+    },
+    {
+      "case": 6,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "permissions",
+        12
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 7,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "permissions",
+        327
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 8,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "permissions",
+        547
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 9,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 10,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 11,
+      "rules": [
+        "network",
+        76
+      ],
+      "model": [
+        "network",
+        72
+      ],
+      "ranked": [
+        "network",
+        76
+      ],
+      "hybrid": [
+        "network",
+        76
+      ]
+    },
+    {
+      "case": 12,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "permissions",
+        1016
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 13,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        1243
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 14,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 15,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        8
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 16,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 17,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        449
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 18,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 19,
+      "rules": [
+        "timeout",
+        30
+      ],
+      "model": [
+        "compile",
+        7
+      ],
+      "ranked": [
+        "timeout",
+        411
+      ],
+      "hybrid": [
+        "timeout",
+        411
+      ]
+    },
+    {
+      "case": 20,
+      "rules": [
+        "permissions",
+        444
+      ],
+      "model": [
+        "compile",
+        443
+      ],
+      "ranked": [
+        "permissions",
+        444
+      ],
+      "hybrid": [
+        "permissions",
+        444
+      ]
+    },
+    {
+      "case": 21,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "network",
+        46
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 22,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "dependency",
+        30
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 23,
+      "rules": [
+        "timeout",
+        27
+      ],
+      "model": [
+        "permissions",
+        12
+      ],
+      "ranked": [
+        "timeout",
+        27
+      ],
+      "hybrid": [
+        "timeout",
+        27
+      ]
+    },
+    {
+      "case": 24,
+      "rules": [
+        "assertion",
+        32
+      ],
+      "model": [
+        "memory",
+        38
+      ],
+      "ranked": [
+        "assertion",
+        32
+      ],
+      "hybrid": [
+        "assertion",
+        32
+      ]
+    },
+    {
+      "case": 25,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        2
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 26,
+      "rules": [
+        "timeout",
+        33
+      ],
+      "model": [
+        "compile",
+        11
+      ],
+      "ranked": [
+        "timeout",
+        33
+      ],
+      "hybrid": [
+        "timeout",
+        33
+      ]
+    },
+    {
+      "case": 27,
+      "rules": [
+        "timeout",
+        33
+      ],
+      "model": [
+        "permissions",
+        12
+      ],
+      "ranked": [
+        "timeout",
+        33
+      ],
+      "hybrid": [
+        "timeout",
+        33
+      ]
+    },
+    {
+      "case": 28,
+      "rules": [
+        "timeout",
+        25
+      ],
+      "model": [
+        "permissions",
+        12
+      ],
+      "ranked": [
+        "timeout",
+        25
+      ],
+      "hybrid": [
+        "timeout",
+        25
+      ]
+    },
+    {
+      "case": 29,
+      "rules": [
+        "timeout",
+        366
+      ],
+      "model": [
+        "compile",
+        10
+      ],
+      "ranked": [
+        "assertion",
+        363
+      ],
+      "hybrid": [
+        "assertion",
+        363
+      ]
+    },
+    {
+      "case": 30,
+      "rules": [
+        "timeout",
+        372
+      ],
+      "model": [
+        "compile",
+        10
+      ],
+      "ranked": [
+        "assertion",
+        369
+      ],
+      "hybrid": [
+        "assertion",
+        369
+      ]
+    },
+    {
+      "case": 31,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 32,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 33,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 34,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "permissions",
+        88
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 35,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        40
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 36,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        14
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 37,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        32
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 38,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        28
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 39,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "permissions",
+        95
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 40,
+      "rules": [
+        "assertion",
+        1068
+      ],
+      "model": [
+        "assertion",
+        1225
+      ],
+      "ranked": [
+        "assertion",
+        1068
+      ],
+      "hybrid": [
+        "assertion",
+        1068
+      ]
+    },
+    {
+      "case": 41,
+      "rules": [
+        "permissions",
+        252
+      ],
+      "model": [
+        "permissions",
+        254
+      ],
+      "ranked": [
+        "permissions",
+        252
+      ],
+      "hybrid": [
+        "permissions",
+        252
+      ]
+    },
+    {
+      "case": 42,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        303
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 43,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        305
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 44,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        323
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 45,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "permissions",
+        1148
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 46,
+      "rules": [
+        "timeout",
+        25
+      ],
+      "model": [
+        "permissions",
+        107
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 47,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        68
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 48,
+      "rules": [
+        "timeout",
+        22
+      ],
+      "model": [
+        "dependency",
+        111
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 49,
+      "rules": [
+        "timeout",
+        25
+      ],
+      "model": [
+        "compile",
+        50
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 50,
+      "rules": [
+        "timeout",
+        25
+      ],
+      "model": [
+        "dependency",
+        115
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 51,
+      "rules": [
+        "assertion",
+        431
+      ],
+      "model": [
+        "compile",
+        12
+      ],
+      "ranked": [
+        "assertion",
+        431
+      ],
+      "hybrid": [
+        "assertion",
+        431
+      ]
+    },
+    {
+      "case": 52,
+      "rules": [
+        "assertion",
+        431
+      ],
+      "model": [
+        "compile",
+        10
+      ],
+      "ranked": [
+        "assertion",
+        431
+      ],
+      "hybrid": [
+        "assertion",
+        431
+      ]
+    },
+    {
+      "case": 53,
+      "rules": [
+        "assertion",
+        429
+      ],
+      "model": [
+        "compile",
+        694
+      ],
+      "ranked": [
+        "assertion",
+        429
+      ],
+      "hybrid": [
+        "assertion",
+        429
+      ]
+    },
+    {
+      "case": 54,
+      "rules": [
+        "assertion",
+        430
+      ],
+      "model": [
+        "memory",
+        514
+      ],
+      "ranked": [
+        "assertion",
+        430
+      ],
+      "hybrid": [
+        "assertion",
+        430
+      ]
+    },
+    {
+      "case": 55,
+      "rules": [
+        "assertion",
+        430
+      ],
+      "model": [
+        "permissions",
+        712
+      ],
+      "ranked": [
+        "assertion",
+        430
+      ],
+      "hybrid": [
+        "assertion",
+        430
+      ]
+    },
+    {
+      "case": 56,
+      "rules": [
+        "assertion",
+        431
+      ],
+      "model": [
+        "compile",
+        10
+      ],
+      "ranked": [
+        "assertion",
+        431
+      ],
+      "hybrid": [
+        "assertion",
+        431
+      ]
+    },
+    {
+      "case": 57,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "memory",
+        2687
+      ],
+      "ranked": [
+        "assertion",
+        2525
+      ],
+      "hybrid": [
+        "assertion",
+        2525
+      ]
+    },
+    {
+      "case": 58,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "dependency",
+        265
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 59,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "dependency",
+        265
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 60,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "network",
+        84
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 61,
+      "rules": [
+        "permissions",
+        874
+      ],
+      "model": [
+        "compile",
+        6
+      ],
+      "ranked": [
+        "assertion",
+        5312
+      ],
+      "hybrid": [
+        "assertion",
+        5312
+      ]
+    },
+    {
+      "case": 62,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        65
+      ],
+      "ranked": [
+        "assertion",
+        65
+      ],
+      "hybrid": [
+        "assertion",
+        65
+      ]
+    },
+    {
+      "case": 63,
+      "rules": [
+        "permissions",
+        899
+      ],
+      "model": [
+        "compile",
+        43
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 64,
+      "rules": [
+        "permissions",
+        899
+      ],
+      "model": [
+        "compile",
+        14
+      ],
+      "ranked": [
+        "assertion",
+        5374
+      ],
+      "hybrid": [
+        "assertion",
+        5374
+      ]
+    },
+    {
+      "case": 65,
+      "rules": [
+        "permissions",
+        874
+      ],
+      "model": [
+        "compile",
+        25
+      ],
+      "ranked": [
+        "assertion",
+        5386
+      ],
+      "hybrid": [
+        "assertion",
+        5386
+      ]
+    },
+    {
+      "case": 66,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        20
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 67,
+      "rules": [
+        "timeout",
+        12
+      ],
+      "model": [
+        "compile",
+        1575
+      ],
+      "ranked": [
+        "assertion",
+        1573
+      ],
+      "hybrid": [
+        "assertion",
+        1573
+      ]
+    },
+    {
+      "case": 68,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "network",
+        74
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 69,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        48
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 70,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "network",
+        78
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 71,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "network",
+        74
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 72,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "network",
+        74
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 73,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "dependency",
+        111
+      ],
+      "ranked": [
+        "dependency",
+        98
+      ],
+      "hybrid": [
+        "dependency",
+        98
+      ]
+    },
+    {
+      "case": 74,
+      "rules": [
+        "permissions",
+        93
+      ],
+      "model": [
+        "dependency",
+        143
+      ],
+      "ranked": [
+        "permissions",
+        93
+      ],
+      "hybrid": [
+        "permissions",
+        93
+      ]
+    },
+    {
+      "case": 75,
+      "rules": [
+        "permissions",
+        95
+      ],
+      "model": [
+        "dependency",
+        145
+      ],
+      "ranked": [
+        "permissions",
+        95
+      ],
+      "hybrid": [
+        "permissions",
+        95
+      ]
+    },
+    {
+      "case": 76,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "dependency",
+        16
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 77,
+      "rules": [
+        "permissions",
+        97
+      ],
+      "model": [
+        "dependency",
+        147
+      ],
+      "ranked": [
+        "permissions",
+        97
+      ],
+      "hybrid": [
+        "permissions",
+        97
+      ]
+    },
+    {
+      "case": 78,
+      "rules": [
+        "timeout",
+        404
+      ],
+      "model": [
+        "memory",
+        2283
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "assertion",
+        510
+      ]
+    },
+    {
+      "case": 79,
+      "rules": [
+        "network",
+        19
+      ],
+      "model": [
+        "network",
+        21
+      ],
+      "ranked": [
+        "network",
+        19
+      ],
+      "hybrid": [
+        "network",
+        19
+      ]
+    },
+    {
+      "case": 80,
+      "rules": [
+        "timeout",
+        393
+      ],
+      "model": [
+        "memory",
+        14
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "assertion",
+        467
+      ]
+    },
+    {
+      "case": 81,
+      "rules": [
+        "timeout",
+        424
+      ],
+      "model": [
+        "compile",
+        544
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 82,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        224
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 83,
+      "rules": [
+        "timeout",
+        139
+      ],
+      "model": [
+        "compile",
+        259
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 84,
+      "rules": [
+        "assertion",
+        167
+      ],
+      "model": [
+        "assertion",
+        203
+      ],
+      "ranked": [
+        "assertion",
+        167
+      ],
+      "hybrid": [
+        "assertion",
+        167
+      ]
+    },
+    {
+      "case": 85,
+      "rules": [
+        "compile",
+        11
+      ],
+      "model": [
+        "permissions",
+        245
+      ],
+      "ranked": [
+        "compile",
+        11
+      ],
+      "hybrid": [
+        "compile",
+        11
+      ]
+    },
+    {
+      "case": 86,
+      "rules": [
+        "timeout",
+        17
+      ],
+      "model": [
+        "compile",
+        9
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 87,
+      "rules": [
+        "timeout",
+        75
+      ],
+      "model": [
+        "network",
+        63
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 88,
+      "rules": [
+        "timeout",
+        26
+      ],
+      "model": [
+        "permissions",
+        737
+      ],
+      "ranked": [
+        "dependency",
+        667
+      ],
+      "hybrid": [
+        "dependency",
+        667
+      ]
+    },
+    {
+      "case": 89,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "network",
+        48
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 90,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        9
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 91,
+      "rules": [
+        "timeout",
+        25
+      ],
+      "model": [
+        "compile",
+        1295
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 92,
+      "rules": [
+        "timeout",
+        31
+      ],
+      "model": [
+        "compile",
+        383
+      ],
+      "ranked": [
+        "timeout",
+        47
+      ],
+      "hybrid": [
+        "timeout",
+        47
+      ]
+    },
+    {
+      "case": 93,
+      "rules": [
+        "timeout",
+        32
+      ],
+      "model": [
+        "compile",
+        257
+      ],
+      "ranked": [
+        "assertion",
+        72
+      ],
+      "hybrid": [
+        "assertion",
+        72
+      ]
+    },
+    {
+      "case": 94,
+      "rules": [
+        "timeout",
+        6
+      ],
+      "model": [
+        "compile",
+        257
+      ],
+      "ranked": [
+        "assertion",
+        46
+      ],
+      "hybrid": [
+        "assertion",
+        46
+      ]
+    },
+    {
+      "case": 95,
+      "rules": [
+        "timeout",
+        6
+      ],
+      "model": [
+        "dependency",
+        9
+      ],
+      "ranked": [
+        "dependency",
+        11
+      ],
+      "hybrid": [
+        "dependency",
+        11
+      ]
+    },
+    {
+      "case": 96,
+      "rules": [
+        "timeout",
+        31
+      ],
+      "model": [
+        "compile",
+        257
+      ],
+      "ranked": [
+        "assertion",
+        71
+      ],
+      "hybrid": [
+        "assertion",
+        71
+      ]
+    },
+    {
+      "case": 97,
+      "rules": [
+        "timeout",
+        8
+      ],
+      "model": [
+        "assertion",
+        12
+      ],
+      "ranked": [
+        "assertion",
+        30
+      ],
+      "hybrid": [
+        "assertion",
+        30
+      ]
+    },
+    {
+      "case": 98,
+      "rules": [
+        "timeout",
+        332
+      ],
+      "model": [
+        "timeout",
+        332
+      ],
+      "ranked": [
+        "timeout",
+        332
+      ],
+      "hybrid": [
+        "timeout",
+        332
+      ]
+    },
+    {
+      "case": 99,
+      "rules": [
+        "timeout",
+        261
+      ],
+      "model": [
+        "timeout",
+        262
+      ],
+      "ranked": [
+        "timeout",
+        261
+      ],
+      "hybrid": [
+        "timeout",
+        261
+      ]
+    },
+    {
+      "case": 100,
+      "rules": [
+        "timeout",
+        243
+      ],
+      "model": [
+        "assertion",
+        13
+      ],
+      "ranked": [
+        "assertion",
+        1547
+      ],
+      "hybrid": [
+        "assertion",
+        1547
+      ]
+    },
+    {
+      "case": 101,
+      "rules": [
+        "timeout",
+        381
+      ],
+      "model": [
+        "timeout",
+        381
+      ],
+      "ranked": [
+        "timeout",
+        381
+      ],
+      "hybrid": [
+        "timeout",
+        381
+      ]
+    },
+    {
+      "case": 102,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 103,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        38
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 104,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "unknown",
+        null
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 105,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        25
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 106,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "timeout",
+        25
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 107,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        25
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 108,
+      "rules": [
+        "dependency",
+        126
+      ],
+      "model": [
+        "compile",
+        7058
+      ],
+      "ranked": [
+        "dependency",
+        126
+      ],
+      "hybrid": [
+        "dependency",
+        126
+      ]
+    },
+    {
+      "case": 109,
+      "rules": [
+        "assertion",
+        841
+      ],
+      "model": [
+        "compile",
+        7132
+      ],
+      "ranked": [
+        "assertion",
+        841
+      ],
+      "hybrid": [
+        "assertion",
+        841
+      ]
+    },
+    {
+      "case": 110,
+      "rules": [
+        "assertion",
+        1622
+      ],
+      "model": [
+        "permissions",
+        7127
+      ],
+      "ranked": [
+        "assertion",
+        1622
+      ],
+      "hybrid": [
+        "assertion",
+        1622
+      ]
+    },
+    {
+      "case": 111,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        9
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 112,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        11
+      ],
+      "ranked": [
+        "compile",
+        11
+      ],
+      "hybrid": [
+        "compile",
+        11
+      ]
+    },
+    {
+      "case": 113,
+      "rules": [
+        "network",
+        1588
+      ],
+      "model": [
+        "permissions",
+        7055
+      ],
+      "ranked": [
+        "network",
+        1588
+      ],
+      "hybrid": [
+        "network",
+        1588
+      ]
+    },
+    {
+      "case": 114,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        947
+      ],
+      "ranked": [
+        "assertion",
+        76
+      ],
+      "hybrid": [
+        "assertion",
+        76
+      ]
+    },
+    {
+      "case": 115,
+      "rules": [
+        "dependency",
+        42
+      ],
+      "model": [
+        "compile",
+        198
+      ],
+      "ranked": [
+        "dependency",
+        42
+      ],
+      "hybrid": [
+        "dependency",
+        42
+      ]
+    },
+    {
+      "case": 116,
+      "rules": [
+        "timeout",
+        31
+      ],
+      "model": [
+        "assertion",
+        40
+      ],
+      "ranked": [
+        "assertion",
+        39
+      ],
+      "hybrid": [
+        "assertion",
+        39
+      ]
+    },
+    {
+      "case": 117,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        149
+      ],
+      "ranked": [
+        "compile",
+        50
+      ],
+      "hybrid": [
+        "compile",
+        50
+      ]
+    },
+    {
+      "case": 118,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "network",
+        46
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    },
+    {
+      "case": 119,
+      "rules": [
+        "timeout",
+        84
+      ],
+      "model": [
+        "memory",
+        43
+      ],
+      "ranked": [
+        "assertion",
+        77
+      ],
+      "hybrid": [
+        "assertion",
+        77
+      ]
+    },
+    {
+      "case": 120,
+      "rules": [
+        "unknown",
+        null
+      ],
+      "model": [
+        "compile",
+        30
+      ],
+      "ranked": [
+        "unknown",
+        null
+      ],
+      "hybrid": [
+        "unknown",
+        null
+      ]
+    }
+  ]
+}
