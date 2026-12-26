@@ -205,6 +205,78 @@ async def plan(observed, available):
         return json.loads(reply.json()["message"]["content"])["next"]
 
 
+# Prefer concrete diagnostics over step summaries and commands that merely mention errors.
+SIGNALS = {
+    "memory": r"oomkilled|out of memory|outofmemory|heap limit|allocation failed",
+    "permissions": r"permission[_ ]denied|accessdenied|unauthorized|forbidden|authentication[_ ]fail|invalid token|\bhttp\S* (401|403)\b|eacces",
+    "dependency": r"modulenotfounderror|no module named|cannot find module|could not find a version|no matching distribution|eresolve|outdated.lockfile|frozen.lockfile.*(?:cannot|not up)|dependency_file_not_resolvable|toolchain (?:not available|is not installed)|requires rustc|not supported by the following package|security_update_not_possible|version solving failed|failed to select a version|unsatisfied dependency|unresolved import|unable to resolve dependency",
+    "database": r"sqlstate|undefinedtable|relation .*does not exist|deadlock detected|migration failed|violates .*constraint",
+    "network": r"econnrefused|enotfound|eaddrinuse|connection (?:refused|reset by peer)|could not resolve host|name or service not known|network is unreachable|dns lookup failed|certificate verify failed",
+    "compile": r"syntax ?error|parsing error|indentationerror|error (?:ts\d+|CS\d+)|error\[E\d+\]|cannot find symbol|compilation failed|incompatible types|cannot cast .* because|incompatible-type|prop-missing|:\d+(?::\d+)?: (?:- )?error: (?:argument|return|type|unused|incompatible|redundant cast|.*has no attribute|cannot|invalid|missing|expected|unsupported|no overload|.*not assignable)",
+    "assertion": r"assertion(?:error|failed|failedError)|\bassertion .*failed|^E\s+assert |(?:expected|expect\().*(?:received|to be |toequal|tobe\(|tohave|tomatch|but got)|snapshot .*mismatch|snapshot assertion|did not raise|conditionnotsatisfiederror|images not close|failed: nomatch|comparisonfailure|assert failed|^[-]{3,} expected:|expected .* got ",
+    "timeout": r"timed? out|deadline exceeded|timeout(?:exception|error):|timeout exceeded|exceeded timeout|due to timeout|timeout waiting|timeout \d+ms exceeded|failed: timeout|time limit exceeded",
+}
+COMPILED = [(k, re.compile(v, re.I)) for k, v in SIGNALS.items()]
+
+
+def ranked(lines, spans=(), diff=""):
+    hits = []
+    for item in lines:
+        text = item["text"].strip()[:1600]
+        if not text or re.search(
+            r"^(?:##\[group\]|##\[command\]|[+$] |echo |if |run |shell:|at |# )|passed on retry|recovered|ignored warning|retry succeeded|##\[warning\]",
+            text,
+            re.I,
+        ):
+            continue
+        for label, pattern in COMPILED:
+            if pattern.search(text):
+                score = 5
+                if re.search(r"^E\s+|##\[error\]|error[:\[]|exception:|^assertion|^fatal", text, re.I):
+                    score += 2
+                if re.search(r"^FAILED |warning|retrying|^test .* \.\.\. ok|^\d+ \|", text, re.I):
+                    score -= 4
+                if any(pattern.search(s["message"]) for s in spans[:12]):
+                    score += 3
+                if any(len(t) > 5 and t in diff for t in text.split()[:10]):
+                    score += 1
+                hits.append((score, label, item))
+                break
+    return sorted(hits, key=lambda x: (-x[0], x[2]["line"]))
+
+
+def focused(lines, spans, diff, *, model=False):
+    hits = ranked(lines, spans, diff)
+    unknown = {
+        "category": "unknown",
+        "line": None,
+        "quote": None,
+        "action": "Collect more evidence.",
+        "engine": "abstain",
+    }
+    if not hits or hits[0][0] < 5:
+        return unknown
+    best, label, item = hits[0]
+    contenders = [h for h in hits if h[0] >= max(5, best - 1)][:6]
+    if len({h[1] for h in contenders}) > 1:
+        if not model:
+            return unknown
+        # Limit model context and accept only a cited, independently supported pair.
+        compact = [{"line": v["line"], "text": v["text"][:150]} for _, _, v in contenders]
+        guess = diagnose(compact, [], "", model=True)
+        for _, category, evidence in contenders:
+            if (guess.get("line"), guess.get("category")) == (evidence["line"], category):
+                return {**guess, "quote": evidence["text"], "engine": "ranked + ollama"}
+        return unknown
+    return {
+        "category": label,
+        "line": item["line"],
+        "quote": item["text"],
+        "action": TIPS[label],
+        "engine": "ranked evidence",
+    }
+
+
 async def investigate(run_id):
     async def inspect(name):
         result = await tools.call_tool(name, {"run_id": run_id})
@@ -215,7 +287,7 @@ async def investigate(run_id):
 
     lines = await inspect("log_lines")
     model = bool(os.getenv("OLLAMA_URL"))
-    observed = {"log_lines": [item["text"][:300] for item in lines[-24:]]}
+    observed = {"log_lines": [item["text"][:130] for _, _, item in ranked(lines)[:6]]}
     # Only disclose the presence of auxiliary evidence until the planner requests it.
     state = read(run_id)
     available = []
@@ -231,11 +303,11 @@ async def investigate(run_id):
         available.remove(choice)
         if choice == "failed_spans":
             spans = await inspect(choice)
-            observed[choice] = spans[:8]
+            observed[choice] = [s["message"][:120] for s in spans[:3]]
         else:
             diff = await inspect(choice)
-            observed[choice] = diff[:2000]
-    result = await asyncio.to_thread(diagnose, lines, spans, diff, model=model)
+            observed[choice] = diff[:400]
+    result = await asyncio.to_thread(focused, lines, spans, diff, model=model)
     return {**result, "tools": list(observed)}
 
 
